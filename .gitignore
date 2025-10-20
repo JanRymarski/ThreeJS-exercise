@@ -1,0 +1,37 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output
+dist/
+build/
+
+# Caches
+.cache/
+.tmp/
+tmp/
+coverage/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files (keep an example committed if needed)
+.env
+.env.*
+!.env.example
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# Misc logs
+*.log
+
+
